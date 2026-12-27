@@ -1,0 +1,28 @@
+{
+  "project_info": {
+    "project_number": "672356915996",
+    "project_id": "earn-pkr-dd000",
+    "storage_bucket": "earn-pkr-dd000.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:672356915996:android:1fc4599427794327b438d9",
+        "android_client_info": {
+          "package_name": "Com.earnpkr.app"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxhzZ84SP6mcDsQie9cScqSDnaljaFtVQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
